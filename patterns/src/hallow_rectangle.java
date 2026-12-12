@@ -1,4 +1,3 @@
-import java.net.SocketOption;
 import java.util.Scanner;
 
 public class hallow_rectangle {
